@@ -2,6 +2,8 @@
 
 **Authors:** Nannagari Dilli and Sairohith Padamatinti
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25541067.svg)](https://doi.org/10.5281/zenodo.25541067)
+
 In federated learning, users train a shared model without sending their photos anywhere. This project asks what happens when some users contribute far fewer images than others, and whether changing how the server averages the models helps them.
 
 Each driver in the State Farm Distracted Driver dataset is one user. The model recognises ten activities, such as texting, drinking or safe driving, from a photo of the driver.
@@ -128,4 +130,4 @@ tests/        Automated tests
 
 ## Licence and citation
 
-The code is under the [MIT licence](LICENSE). The dataset has its own rules on Kaggle. To cite this project, use [CITATION.cff](CITATION.cff).
+The code is under the [MIT licence](LICENSE). The dataset has its own rules on Kaggle. To cite this project, use [CITATION.cff](CITATION.cff) or the DOI [10.5281/zenodo.25541067](https://doi.org/10.5281/zenodo.25541067).
