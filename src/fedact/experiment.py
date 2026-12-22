@@ -53,7 +53,9 @@ def run_one(model_name, method, seed, data, cfg: Config, device, out: Path) -> d
     result_file = out / "runs" / f"{tag}.json"
     if result_file.exists():
         saved = json.loads(result_file.read_text())
-        if saved["config"] == json.loads(json.dumps(cfg.to_dict())):
+        # The list of seeds does not affect a single run, so it may differ.
+        current = json.loads(json.dumps(cfg.to_dict()))
+        if {**saved["config"], "seeds": None} == {**current, "seeds": None}:
             print(f"[skip] {tag}", flush=True)
             return saved
     images, labels, y = data["images"], data["labels"], data["labels"].numpy()

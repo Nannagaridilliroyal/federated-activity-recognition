@@ -25,7 +25,7 @@ class Config:
     mean_client_size: int = 150
     min_client_size: int = 20
     # Training
-    seeds: tuple = (0, 1, 2)
+    seeds: tuple = (0, 1)
     rounds: int = 30
     local_epochs: int = 2
     batch_size: int = 32

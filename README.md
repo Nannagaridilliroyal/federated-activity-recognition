@@ -17,7 +17,7 @@ Each driver in the State Farm Distracted Driver dataset is one user. The model r
 | Uniform weights | same as above | the same for every driver |
 | FedProx | same as above | proportional, with a penalty for drifting from the global model |
 
-Every method uses the same total number of training images. Each one is run with a **custom CNN** trained from scratch and with a **ResNet18** pretrained on ImageNet, over three random seeds.
+Every method uses the same total number of training images. Each one is run with a **custom CNN** trained from scratch and with a **ResNet18** pretrained on ImageNet, over two random seeds.
 
 ## Results
 
