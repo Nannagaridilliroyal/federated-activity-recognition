@@ -1,0 +1,14 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+venv/
+.venv/
+# Dataset
+data/*
+!data/README.md
+# Large files, and figures that show drivers' photos
+outputs/runs/*.npz
+outputs/figures_with_photos/
+outputs/checkpoints/*
+!outputs/checkpoints/*__unequal_fedavg.pt
+fedact_outputs.zip
