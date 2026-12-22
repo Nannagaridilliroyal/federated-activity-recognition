@@ -1,0 +1,40 @@
+true,predicted,images
+talking to passenger,safe driving,164
+hair and makeup,phone (right),88
+drinking,texting (right),47
+safe driving,texting (left),40
+safe driving,talking to passenger,35
+texting (left),safe driving,31
+hair and makeup,reaching behind,30
+safe driving,texting (right),30
+phone (left),safe driving,26
+reaching behind,talking to passenger,24
+hair and makeup,drinking,21
+texting (right),talking to passenger,20
+texting (left),talking to passenger,17
+operating radio,safe driving,17
+hair and makeup,talking to passenger,16
+phone (right),drinking,15
+talking to passenger,operating radio,14
+reaching behind,phone (right),14
+texting (right),safe driving,14
+safe driving,hair and makeup,8
+phone (left),texting (left),7
+hair and makeup,texting (right),7
+texting (right),texting (left),6
+hair and makeup,safe driving,6
+talking to passenger,texting (left),6
+drinking,hair and makeup,4
+hair and makeup,phone (left),4
+talking to passenger,phone (left),4
+drinking,phone (right),3
+phone (right),phone (left),3
+reaching behind,safe driving,2
+texting (right),operating radio,2
+safe driving,phone (right),1
+reaching behind,texting (right),1
+safe driving,drinking,1
+talking to passenger,texting (right),1
+talking to passenger,reaching behind,1
+texting (left),texting (right),1
+texting (right),reaching behind,1

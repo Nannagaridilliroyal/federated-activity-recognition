@@ -1,0 +1,58 @@
+true,predicted,images
+phone (right),reaching behind,444
+hair and makeup,reaching behind,316
+drinking,reaching behind,274
+phone (left),talking to passenger,210
+safe driving,phone (left),178
+texting (left),talking to passenger,145
+texting (left),texting (right),129
+talking to passenger,safe driving,110
+texting (left),phone (left),104
+phone (left),safe driving,87
+safe driving,texting (left),77
+safe driving,talking to passenger,75
+safe driving,texting (right),73
+drinking,texting (right),69
+phone (left),texting (left),66
+texting (left),safe driving,63
+talking to passenger,texting (right),49
+talking to passenger,phone (left),47
+texting (right),hair and makeup,40
+reaching behind,texting (right),39
+texting (right),drinking,39
+drinking,phone (right),38
+hair and makeup,drinking,37
+reaching behind,drinking,35
+texting (right),talking to passenger,33
+operating radio,texting (left),28
+texting (right),phone (right),28
+operating radio,talking to passenger,26
+reaching behind,talking to passenger,25
+talking to passenger,operating radio,24
+phone (left),texting (right),19
+phone (right),hair and makeup,17
+hair and makeup,texting (right),17
+reaching behind,phone (right),15
+safe driving,reaching behind,15
+hair and makeup,phone (right),14
+hair and makeup,talking to passenger,14
+phone (right),texting (right),12
+texting (right),reaching behind,8
+safe driving,hair and makeup,8
+safe driving,drinking,8
+phone (left),phone (right),7
+drinking,talking to passenger,7
+phone (left),drinking,7
+phone (right),drinking,7
+phone (left),reaching behind,6
+operating radio,texting (right),6
+texting (right),safe driving,6
+reaching behind,hair and makeup,5
+drinking,hair and makeup,4
+operating radio,phone (left),4
+safe driving,phone (right),3
+hair and makeup,phone (left),2
+operating radio,reaching behind,2
+phone (right),talking to passenger,1
+safe driving,operating radio,1
+texting (right),phone (left),1

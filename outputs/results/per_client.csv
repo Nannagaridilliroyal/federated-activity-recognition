@@ -1,0 +1,217 @@
+model,method,seed,driver,train_images,holdout_acc
+Custom CNN,Centralised (reference),0,p002,42,0.875
+Custom CNN,Centralised (reference),0,p012,187,0.975
+Custom CNN,Centralised (reference),0,p014,107,0.9125
+Custom CNN,Centralised (reference),0,p015,61,0.85
+Custom CNN,Centralised (reference),0,p016,484,1.0
+Custom CNN,Centralised (reference),0,p022,271,0.9625
+Custom CNN,Centralised (reference),0,p026,394,0.9625
+Custom CNN,Centralised (reference),0,p035,73,0.9875
+Custom CNN,Centralised (reference),0,p039,129,0.9625
+Custom CNN,Centralised (reference),0,p041,34,0.975
+Custom CNN,Centralised (reference),0,p042,29,0.9125
+Custom CNN,Centralised (reference),0,p045,155,0.9625
+Custom CNN,Centralised (reference),0,p047,24,0.7125
+Custom CNN,Centralised (reference),0,p050,20,0.35
+Custom CNN,Centralised (reference),0,p056,88,0.8875
+Custom CNN,Centralised (reference),0,p066,225,0.925
+Custom CNN,Centralised (reference),0,p072,50,0.7692307692307693
+Custom CNN,Centralised (reference),0,p075,327,0.9
+Custom CNN,"Equal data, FedAvg",0,p002,150,0.3
+Custom CNN,"Equal data, FedAvg",0,p012,150,0.2
+Custom CNN,"Equal data, FedAvg",0,p014,150,0.2625
+Custom CNN,"Equal data, FedAvg",0,p015,150,0.2875
+Custom CNN,"Equal data, FedAvg",0,p016,150,0.3625
+Custom CNN,"Equal data, FedAvg",0,p022,150,0.325
+Custom CNN,"Equal data, FedAvg",0,p026,150,0.2625
+Custom CNN,"Equal data, FedAvg",0,p035,150,0.2875
+Custom CNN,"Equal data, FedAvg",0,p039,150,0.2375
+Custom CNN,"Equal data, FedAvg",0,p041,150,0.375
+Custom CNN,"Equal data, FedAvg",0,p042,150,0.2
+Custom CNN,"Equal data, FedAvg",0,p045,150,0.4875
+Custom CNN,"Equal data, FedAvg",0,p047,150,0.2125
+Custom CNN,"Equal data, FedAvg",0,p050,150,0.1125
+Custom CNN,"Equal data, FedAvg",0,p056,150,0.2
+Custom CNN,"Equal data, FedAvg",0,p066,150,0.5125
+Custom CNN,"Equal data, FedAvg",0,p072,150,0.23076923076923078
+Custom CNN,"Equal data, FedAvg",0,p075,150,0.2125
+Custom CNN,"Unequal data, FedAvg",0,p002,42,0.225
+Custom CNN,"Unequal data, FedAvg",0,p012,187,0.2375
+Custom CNN,"Unequal data, FedAvg",0,p014,107,0.2125
+Custom CNN,"Unequal data, FedAvg",0,p015,61,0.2125
+Custom CNN,"Unequal data, FedAvg",0,p016,484,0.575
+Custom CNN,"Unequal data, FedAvg",0,p022,271,0.4125
+Custom CNN,"Unequal data, FedAvg",0,p026,394,0.425
+Custom CNN,"Unequal data, FedAvg",0,p035,73,0.3875
+Custom CNN,"Unequal data, FedAvg",0,p039,129,0.15
+Custom CNN,"Unequal data, FedAvg",0,p041,34,0.4125
+Custom CNN,"Unequal data, FedAvg",0,p042,29,0.225
+Custom CNN,"Unequal data, FedAvg",0,p045,155,0.35
+Custom CNN,"Unequal data, FedAvg",0,p047,24,0.35
+Custom CNN,"Unequal data, FedAvg",0,p050,20,0.1125
+Custom CNN,"Unequal data, FedAvg",0,p056,88,0.25
+Custom CNN,"Unequal data, FedAvg",0,p066,225,0.5625
+Custom CNN,"Unequal data, FedAvg",0,p072,50,0.24615384615384617
+Custom CNN,"Unequal data, FedAvg",0,p075,327,0.3
+Custom CNN,"Unequal, tempered weights",0,p002,42,0.35
+Custom CNN,"Unequal, tempered weights",0,p012,187,0.2125
+Custom CNN,"Unequal, tempered weights",0,p014,107,0.2625
+Custom CNN,"Unequal, tempered weights",0,p015,61,0.2875
+Custom CNN,"Unequal, tempered weights",0,p016,484,0.5625
+Custom CNN,"Unequal, tempered weights",0,p022,271,0.325
+Custom CNN,"Unequal, tempered weights",0,p026,394,0.4125
+Custom CNN,"Unequal, tempered weights",0,p035,73,0.4125
+Custom CNN,"Unequal, tempered weights",0,p039,129,0.225
+Custom CNN,"Unequal, tempered weights",0,p041,34,0.4125
+Custom CNN,"Unequal, tempered weights",0,p042,29,0.275
+Custom CNN,"Unequal, tempered weights",0,p045,155,0.275
+Custom CNN,"Unequal, tempered weights",0,p047,24,0.2625
+Custom CNN,"Unequal, tempered weights",0,p050,20,0.125
+Custom CNN,"Unequal, tempered weights",0,p056,88,0.1875
+Custom CNN,"Unequal, tempered weights",0,p066,225,0.5875
+Custom CNN,"Unequal, tempered weights",0,p072,50,0.27692307692307694
+Custom CNN,"Unequal, tempered weights",0,p075,327,0.225
+Custom CNN,"Unequal, uniform weights",0,p002,42,0.3875
+Custom CNN,"Unequal, uniform weights",0,p012,187,0.175
+Custom CNN,"Unequal, uniform weights",0,p014,107,0.2125
+Custom CNN,"Unequal, uniform weights",0,p015,61,0.3
+Custom CNN,"Unequal, uniform weights",0,p016,484,0.475
+Custom CNN,"Unequal, uniform weights",0,p022,271,0.275
+Custom CNN,"Unequal, uniform weights",0,p026,394,0.2625
+Custom CNN,"Unequal, uniform weights",0,p035,73,0.25
+Custom CNN,"Unequal, uniform weights",0,p039,129,0.1875
+Custom CNN,"Unequal, uniform weights",0,p041,34,0.55
+Custom CNN,"Unequal, uniform weights",0,p042,29,0.2
+Custom CNN,"Unequal, uniform weights",0,p045,155,0.3625
+Custom CNN,"Unequal, uniform weights",0,p047,24,0.225
+Custom CNN,"Unequal, uniform weights",0,p050,20,0.075
+Custom CNN,"Unequal, uniform weights",0,p056,88,0.1875
+Custom CNN,"Unequal, uniform weights",0,p066,225,0.4625
+Custom CNN,"Unequal, uniform weights",0,p072,50,0.18461538461538463
+Custom CNN,"Unequal, uniform weights",0,p075,327,0.2125
+Custom CNN,"Unequal, FedProx",0,p002,42,0.3625
+Custom CNN,"Unequal, FedProx",0,p012,187,0.225
+Custom CNN,"Unequal, FedProx",0,p014,107,0.2375
+Custom CNN,"Unequal, FedProx",0,p015,61,0.2
+Custom CNN,"Unequal, FedProx",0,p016,484,0.625
+Custom CNN,"Unequal, FedProx",0,p022,271,0.3875
+Custom CNN,"Unequal, FedProx",0,p026,394,0.425
+Custom CNN,"Unequal, FedProx",0,p035,73,0.3875
+Custom CNN,"Unequal, FedProx",0,p039,129,0.175
+Custom CNN,"Unequal, FedProx",0,p041,34,0.4125
+Custom CNN,"Unequal, FedProx",0,p042,29,0.2125
+Custom CNN,"Unequal, FedProx",0,p045,155,0.25
+Custom CNN,"Unequal, FedProx",0,p047,24,0.2625
+Custom CNN,"Unequal, FedProx",0,p050,20,0.0875
+Custom CNN,"Unequal, FedProx",0,p056,88,0.2125
+Custom CNN,"Unequal, FedProx",0,p066,225,0.4875
+Custom CNN,"Unequal, FedProx",0,p072,50,0.27692307692307694
+Custom CNN,"Unequal, FedProx",0,p075,327,0.275
+ResNet18 (ImageNet),Centralised (reference),0,p002,42,0.9625
+ResNet18 (ImageNet),Centralised (reference),0,p012,187,1.0
+ResNet18 (ImageNet),Centralised (reference),0,p014,107,0.975
+ResNet18 (ImageNet),Centralised (reference),0,p015,61,1.0
+ResNet18 (ImageNet),Centralised (reference),0,p016,484,1.0
+ResNet18 (ImageNet),Centralised (reference),0,p022,271,0.9875
+ResNet18 (ImageNet),Centralised (reference),0,p026,394,0.9875
+ResNet18 (ImageNet),Centralised (reference),0,p035,73,0.975
+ResNet18 (ImageNet),Centralised (reference),0,p039,129,1.0
+ResNet18 (ImageNet),Centralised (reference),0,p041,34,1.0
+ResNet18 (ImageNet),Centralised (reference),0,p042,29,1.0
+ResNet18 (ImageNet),Centralised (reference),0,p045,155,1.0
+ResNet18 (ImageNet),Centralised (reference),0,p047,24,0.95
+ResNet18 (ImageNet),Centralised (reference),0,p050,20,0.9375
+ResNet18 (ImageNet),Centralised (reference),0,p056,88,0.9875
+ResNet18 (ImageNet),Centralised (reference),0,p066,225,0.975
+ResNet18 (ImageNet),Centralised (reference),0,p072,50,0.9846153846153847
+ResNet18 (ImageNet),Centralised (reference),0,p075,327,0.975
+ResNet18 (ImageNet),"Equal data, FedAvg",0,p002,150,0.9375
+ResNet18 (ImageNet),"Equal data, FedAvg",0,p012,150,0.9875
+ResNet18 (ImageNet),"Equal data, FedAvg",0,p014,150,0.95
+ResNet18 (ImageNet),"Equal data, FedAvg",0,p015,150,0.9625
+ResNet18 (ImageNet),"Equal data, FedAvg",0,p016,150,0.9625
+ResNet18 (ImageNet),"Equal data, FedAvg",0,p022,150,0.975
+ResNet18 (ImageNet),"Equal data, FedAvg",0,p026,150,0.925
+ResNet18 (ImageNet),"Equal data, FedAvg",0,p035,150,1.0
+ResNet18 (ImageNet),"Equal data, FedAvg",0,p039,150,1.0
+ResNet18 (ImageNet),"Equal data, FedAvg",0,p041,150,1.0
+ResNet18 (ImageNet),"Equal data, FedAvg",0,p042,150,0.9875
+ResNet18 (ImageNet),"Equal data, FedAvg",0,p045,150,0.9875
+ResNet18 (ImageNet),"Equal data, FedAvg",0,p047,150,0.9875
+ResNet18 (ImageNet),"Equal data, FedAvg",0,p050,150,0.9375
+ResNet18 (ImageNet),"Equal data, FedAvg",0,p056,150,0.9625
+ResNet18 (ImageNet),"Equal data, FedAvg",0,p066,150,0.95
+ResNet18 (ImageNet),"Equal data, FedAvg",0,p072,150,1.0
+ResNet18 (ImageNet),"Equal data, FedAvg",0,p075,150,0.95
+ResNet18 (ImageNet),"Unequal data, FedAvg",0,p002,42,0.7875
+ResNet18 (ImageNet),"Unequal data, FedAvg",0,p012,187,0.9625
+ResNet18 (ImageNet),"Unequal data, FedAvg",0,p014,107,0.925
+ResNet18 (ImageNet),"Unequal data, FedAvg",0,p015,61,0.8
+ResNet18 (ImageNet),"Unequal data, FedAvg",0,p016,484,1.0
+ResNet18 (ImageNet),"Unequal data, FedAvg",0,p022,271,0.9875
+ResNet18 (ImageNet),"Unequal data, FedAvg",0,p026,394,0.9875
+ResNet18 (ImageNet),"Unequal data, FedAvg",0,p035,73,1.0
+ResNet18 (ImageNet),"Unequal data, FedAvg",0,p039,129,0.925
+ResNet18 (ImageNet),"Unequal data, FedAvg",0,p041,34,1.0
+ResNet18 (ImageNet),"Unequal data, FedAvg",0,p042,29,0.8375
+ResNet18 (ImageNet),"Unequal data, FedAvg",0,p045,155,0.9875
+ResNet18 (ImageNet),"Unequal data, FedAvg",0,p047,24,0.675
+ResNet18 (ImageNet),"Unequal data, FedAvg",0,p050,20,0.7875
+ResNet18 (ImageNet),"Unequal data, FedAvg",0,p056,88,0.8125
+ResNet18 (ImageNet),"Unequal data, FedAvg",0,p066,225,0.9375
+ResNet18 (ImageNet),"Unequal data, FedAvg",0,p072,50,0.5846153846153846
+ResNet18 (ImageNet),"Unequal data, FedAvg",0,p075,327,0.9875
+ResNet18 (ImageNet),"Unequal, tempered weights",0,p002,42,0.8375
+ResNet18 (ImageNet),"Unequal, tempered weights",0,p012,187,0.975
+ResNet18 (ImageNet),"Unequal, tempered weights",0,p014,107,0.9375
+ResNet18 (ImageNet),"Unequal, tempered weights",0,p015,61,0.875
+ResNet18 (ImageNet),"Unequal, tempered weights",0,p016,484,1.0
+ResNet18 (ImageNet),"Unequal, tempered weights",0,p022,271,0.9875
+ResNet18 (ImageNet),"Unequal, tempered weights",0,p026,394,0.975
+ResNet18 (ImageNet),"Unequal, tempered weights",0,p035,73,0.9875
+ResNet18 (ImageNet),"Unequal, tempered weights",0,p039,129,0.9625
+ResNet18 (ImageNet),"Unequal, tempered weights",0,p041,34,0.9875
+ResNet18 (ImageNet),"Unequal, tempered weights",0,p042,29,0.9
+ResNet18 (ImageNet),"Unequal, tempered weights",0,p045,155,0.9875
+ResNet18 (ImageNet),"Unequal, tempered weights",0,p047,24,0.8125
+ResNet18 (ImageNet),"Unequal, tempered weights",0,p050,20,0.825
+ResNet18 (ImageNet),"Unequal, tempered weights",0,p056,88,0.875
+ResNet18 (ImageNet),"Unequal, tempered weights",0,p066,225,0.9375
+ResNet18 (ImageNet),"Unequal, tempered weights",0,p072,50,0.8923076923076924
+ResNet18 (ImageNet),"Unequal, tempered weights",0,p075,327,1.0
+ResNet18 (ImageNet),"Unequal, uniform weights",0,p002,42,0.9125
+ResNet18 (ImageNet),"Unequal, uniform weights",0,p012,187,0.9375
+ResNet18 (ImageNet),"Unequal, uniform weights",0,p014,107,0.95
+ResNet18 (ImageNet),"Unequal, uniform weights",0,p015,61,0.9125
+ResNet18 (ImageNet),"Unequal, uniform weights",0,p016,484,0.95
+ResNet18 (ImageNet),"Unequal, uniform weights",0,p022,271,0.9875
+ResNet18 (ImageNet),"Unequal, uniform weights",0,p026,394,0.9375
+ResNet18 (ImageNet),"Unequal, uniform weights",0,p035,73,1.0
+ResNet18 (ImageNet),"Unequal, uniform weights",0,p039,129,0.95
+ResNet18 (ImageNet),"Unequal, uniform weights",0,p041,34,0.9875
+ResNet18 (ImageNet),"Unequal, uniform weights",0,p042,29,0.9125
+ResNet18 (ImageNet),"Unequal, uniform weights",0,p045,155,0.9875
+ResNet18 (ImageNet),"Unequal, uniform weights",0,p047,24,0.9
+ResNet18 (ImageNet),"Unequal, uniform weights",0,p050,20,0.8375
+ResNet18 (ImageNet),"Unequal, uniform weights",0,p056,88,0.9
+ResNet18 (ImageNet),"Unequal, uniform weights",0,p066,225,0.95
+ResNet18 (ImageNet),"Unequal, uniform weights",0,p072,50,0.9230769230769231
+ResNet18 (ImageNet),"Unequal, uniform weights",0,p075,327,0.9625
+ResNet18 (ImageNet),"Unequal, FedProx",0,p002,42,0.775
+ResNet18 (ImageNet),"Unequal, FedProx",0,p012,187,0.95
+ResNet18 (ImageNet),"Unequal, FedProx",0,p014,107,0.9375
+ResNet18 (ImageNet),"Unequal, FedProx",0,p015,61,0.85
+ResNet18 (ImageNet),"Unequal, FedProx",0,p016,484,1.0
+ResNet18 (ImageNet),"Unequal, FedProx",0,p022,271,0.9875
+ResNet18 (ImageNet),"Unequal, FedProx",0,p026,394,1.0
+ResNet18 (ImageNet),"Unequal, FedProx",0,p035,73,1.0
+ResNet18 (ImageNet),"Unequal, FedProx",0,p039,129,0.925
+ResNet18 (ImageNet),"Unequal, FedProx",0,p041,34,1.0
+ResNet18 (ImageNet),"Unequal, FedProx",0,p042,29,0.8625
+ResNet18 (ImageNet),"Unequal, FedProx",0,p045,155,1.0
+ResNet18 (ImageNet),"Unequal, FedProx",0,p047,24,0.6875
+ResNet18 (ImageNet),"Unequal, FedProx",0,p050,20,0.7375
+ResNet18 (ImageNet),"Unequal, FedProx",0,p056,88,0.85
+ResNet18 (ImageNet),"Unequal, FedProx",0,p066,225,0.925
+ResNet18 (ImageNet),"Unequal, FedProx",0,p072,50,0.5692307692307692
+ResNet18 (ImageNet),"Unequal, FedProx",0,p075,327,0.9875
