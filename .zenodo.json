@@ -1,0 +1,9 @@
+{
+  "title": "Federated activity recognition when users contribute unequal data",
+  "description": "Code, trained models and results for a course project on federated image classification of driver activities. It compares a custom CNN with a pretrained ResNet18 when drivers contribute equal or unequal numbers of images, and tests three ways to reduce the harm to low contributors.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [{"name": "Nannagari Dilli"}, {"name": "Sairohith Padamatinti"}],
+  "keywords": ["federated learning", "activity recognition", "convolutional neural network", "transfer learning", "fairness"]
+}

@@ -21,18 +21,43 @@ Every method uses the same total number of training images. Each one is run with
 
 ## Results
 
-These are preliminary results from one random seed (seed 0), so small differences may be chance. "Unseen" is accuracy on the five test drivers. "Low" and "High" are accuracy on held-out photos of the training drivers with the least and the most data (a third each, always grouped by the unequal setting).
+Accuracy in percent, mean ± standard deviation over two random seeds. "Unseen drivers" are the five test drivers. "Low" and "high contributors" are the thirds of the training drivers with the least and the most data in the unequal setting, measured on their held-out photos.
 
-| Method | CNN unseen | CNN low | CNN high | ResNet18 unseen | ResNet18 low | ResNet18 high |
-|---|---|---|---|---|---|---|
-| Centralised (reference) | 69.1% | 76.6% | 95.4% | 87.1% | 97.2% | 98.8% |
-| FedAvg, equal data | 30.3% | 23.8% | 31.2% | 89.1% | 97.5% | 95.8% |
-| FedAvg, unequal data | 34.7% | 26.2% | 41.9% | 84.7% | 77.9% | 97.7% |
-| Tempered weights, unequal data | 33.5% | 28.4% | 38.8% | 83.5% | 87.6% | 97.9% |
-| Uniform weights, unequal data | 35.4% | 27.0% | 31.0% | 84.0% | 91.2% | 95.4% |
-| FedProx, unequal data | 34.4% | 26.9% | 40.4% | 84.8% | 77.2% | 97.5% |
+**ResNet18, pretrained on ImageNet**
 
-Running the experiment writes the tables to `outputs/results/` and the figures to `outputs/figures/`.
+| Method | Unseen drivers | Low contributors | High contributors | Worst driver |
+|---|---|---|---|---|
+| Centralised (reference) | 85.4 ± 2.4 | 96.5 ± 1.1 | 99.1 ± 0.4 | 92.5 ± 1.8 |
+| Equal data, FedAvg | 88.8 ± 0.4 | 96.5 ± 1.4 | 95.5 ± 0.4 | 91.9 ± 0.9 |
+| Unequal data, FedAvg | 85.7 ± 1.3 | 79.1 ± 1.8 | 97.6 ± 0.1 | 64.9 ± 9.0 |
+| Unequal, tempered weights | 85.2 ± 2.4 | 86.0 ± 2.3 | 97.4 ± 0.7 | 76.2 ± 7.1 |
+| Unequal, uniform weights | 86.0 ± 2.9 | 90.8 ± 0.7 | 96.2 ± 1.2 | 83.1 ± 0.9 |
+| Unequal, FedProx | 85.2 ± 0.5 | 77.3 ± 0.1 | 97.6 ± 0.1 | 62.8 ± 8.4 |
+
+**Custom CNN, trained from scratch**
+
+| Method | Unseen drivers | Low contributors | High contributors | Worst driver |
+|---|---|---|---|---|
+| Centralised (reference) | 72.7 ± 5.0 | 82.7 ± 8.6 | 96.3 ± 1.2 | 56.9 ± 30.9 |
+| Equal data, FedAvg | 29.7 ± 0.9 | 25.9 ± 2.9 | 24.4 ± 9.7 | 10.6 ± 0.9 |
+| Unequal data, FedAvg | 30.7 ± 5.7 | 30.2 ± 5.7 | 36.5 ± 7.7 | 8.1 ± 4.4 |
+| Unequal, tempered weights | 31.1 ± 3.4 | 32.9 ± 6.5 | 32.4 ± 9.0 | 8.1 ± 6.2 |
+| Unequal, uniform weights | 30.7 ± 6.6 | 25.6 ± 2.0 | 24.6 ± 9.1 | 5.6 ± 2.7 |
+| Unequal, FedProx | 31.7 ± 3.9 | 30.6 ± 5.2 | 36.0 ± 6.2 | 7.5 ± 1.8 |
+
+![Accuracy of all methods on unseen drivers](outputs/figures/method_comparison.png)
+
+![Accuracy of low and high contributors](outputs/figures/low_vs_high_contributors.png)
+
+What the results show:
+
+- With ResNet18, unequal data mainly hurt the drivers who contributed little. Under FedAvg their accuracy was 18.5 points below that of high contributors, while with equal data there was almost no gap.
+- Uniform weights reduced that gap to 5.5 points and tempered weights to 11.4 points, with no clear change on unseen drivers. FedProx did not reduce it.
+- Transfer learning beat the custom CNN in every setting.
+- The custom CNN reached only about 30% in the federated settings, compared with 72.7% when trained centrally. Its training loss was still falling after 30 rounds, so it had not finished learning. Its differences between federated methods are smaller than the variation between seeds and should not be interpreted.
+- Two seeds and five test drivers are few, so small differences may be chance.
+
+All tables are in `outputs/results/` and all figures in `outputs/figures/`. The confusion matrices, ROC curves and training curves show the first seed.
 
 ## Dataset
 

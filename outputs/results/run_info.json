@@ -58,7 +58,8 @@
   ]
  },
  "seeds_finished": [
-  0
+  0,
+  1
  ],
  "dataset": {
   "images": 22424,
@@ -107,5 +108,5 @@
  "python": "3.13.18",
  "torch": "2.14.1+cu130",
  "device": "Tesla T4",
- "train_seconds": 3989.4
+ "train_seconds": 7974.3
 }
